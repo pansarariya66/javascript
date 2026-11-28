@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Largest Three Number</title>
+</head>
+<body>
+    <script>
+        let n1 = 23;
+        let n2 = 12;
+        let n3 = 55;
+        let largest;
+
+        if (n1 >= n2 && n1 >= n3) {
+            largest = n1;
+        } else if (n2 >= n1 && n2 >= n3) {
+            largest = n2;
+        } else {
+            largest = n3;
+        }
+        console.log("The Largest Number is:" + largest);
+    </script>
+</body>
+</html>
