@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert Seconds</title>
+</head>
+<body>
+    <script>
+        let totalSeconds = 3665;
+
+        let hours = Math.floor(totalSeconds / 3600);
+        let remainingSeconds = totalSeconds % 3600;
+
+        let minutes = Math.floor(remainingSeconds / 60);
+        let seconds = remainingSeconds % 60;
+
+        console.log(hours + " Hours, " + minutes + " Minutes, " + seconds + " Seconds");
+    </script>
+</body>
+</html>
